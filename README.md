@@ -7,7 +7,8 @@ Step 1: Activate Azure Operative account
 
 Step 2: Check for Hidden permissions via the resource group that wasn't visible before now that the operative account has been activated 
 
-<img width="1920" height="919" alt="image" src="https://github.com/user-attachments/assets/22bee62d-dbdf-4cb2-b344-68bdf091061f" />
+<img width="1920" height="919" alt="image" src="https://github.com/user-attachments/assets/93ae068a-8f63-4917-97fb-ef39eb0431b9" />
+
 
 
 Step 3: Using Azure CLI because I was not able to find the owner name through the filter in Role Assignments
